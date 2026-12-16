@@ -1,0 +1,40 @@
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 1rem;
+}
+
+h1,
+h2 {
+    color: #222;
+}
+
+p {
+    color: #333;
+}
+
+.post {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.post p {
+    color: #555;
+}
+
+#author {
+    text-align: center;
+    padding-bottom: 1rem;
+}
+
+#related-links {
+    list-style-type: square;
+}
+
+#contact-details {
+    text-align: center;
+    font-size: 0.9rem;
+}

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="Contact form with a variety of inputs and a product listing table, built for IWT Practical 3."
+        />
+        <meta
+            name="keywords"
+            content="HTML, contact form, product listing, table, IWT"
+        />
+        <meta name="author" content="CSE AIFT Student" />
+        <title>Practical 3</title>
+        <link
+            rel="icon"
+            type="image/svg+xml"
+            href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%234caf50'/%3E%3Cpath d='M4 5h8v6H4z' fill='%23fff'/%3E%3C/svg%3E"
+        />
+    </head>
+    <body>
+        <form>
+            <fieldset>
+                <legend><b>User Personal Information</b></legend>
+                <label>Enter your full name:</label>
+                <input type="text" placeholder="Enter Name" />
+                <br /><br />
+
+                <label>Enter your email:</label>
+                <input type="email" placeholder="Enter a valid email" />
+                <br /><br />
+
+                <label>Enter your password:</label>
+                <input
+                    type="password"
+                    placeholder="password must be 5-10characters"
+                />
+                <br /><br />
+
+                <label>Confirm your password:</label>
+                <input type="password" placeholder="Re-enter your password" />
+                <br /><br />
+
+                <label>Enter your gender:</label>
+                <br /><br />
+
+                <input type="radio" name="gender" value="male" />
+                <label>Male</label>
+
+                <input type="radio" name="gender" value="female" />
+                <label>Female</label>
+
+                <input type="radio" name="gender" value="others" />
+                <label>Others</label>
+                <br /><br />
+
+                <label>Enter your Date of Birth:</label>
+                <input type="date" />
+                <br /><br />
+
+                <label>Enter your Address:</label>
+                <textarea rows="2" cols="28"></textarea>
+                <br /><br />
+
+                <label>Hobbies</label>
+                <br /><br />
+
+                <input type="checkbox" name="hobby" value="reading" />
+                <label>Reading</label>
+                <input type="checkbox" name="hobby" value="music" />
+                <label>Music</label>
+                <input type="checkbox" name="hobby" value="sports" />
+                <label>Sports</label>
+                <br /><br />
+
+                <label>Enter Website:</label>
+                <input type="url" placeholder="www.example.com" />
+                <br /><br />
+
+                <label>Telephone Number:</label>
+                <input type="tel" placeholder="Enter 10 digits" />
+                <br /><br />
+
+                <label>Select your course:</label>
+                <select>
+                    <option>--Select Course--</option>
+                    <option>Course 1</option>
+                    <option>Course 2</option>
+                    <option>Course 3</option>
+                    <option>Course 4</option>
+                </select>
+                <br /><br />
+
+                <input type="submit" value="Submit" />
+            </fieldset>
+        </form>
+
+        <h2>Product Listing</h2>
+        <table border="1" cellpadding="8" cellspacing="5" align="center">
+            <caption>
+                Available Products
+            </caption>
+            <thead>
+                <tr>
+                    <th>Product ID</th>
+                    <th>Product Name</th>
+                    <th>Category</th>
+                    <th>Price (₹)</th>
+                    <th>Stock</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td align="center">P101</td>
+                    <td align="left">Laptop</td>
+                    <td align="left">Electronics</td>
+                    <td align="right">65000</td>
+                    <td align="center">25</td>
+                </tr>
+                <tr>
+                    <td align="center">P102</td>
+                    <td align="left">Smartphone</td>
+                    <td align="left">Electronics</td>
+                    <td align="right">25000</td>
+                    <td align="center">40</td>
+                </tr>
+                <tr>
+                    <td align="center">P103</td>
+                    <td align="left">Headphones</td>
+                    <td align="left">Accessories</td>
+                    <td align="right">1500</td>
+                    <td align="center">60</td>
+                </tr>
+                <tr>
+                    <td align="center">P104</td>
+                    <td align="left">Smart Watch</td>
+                    <td align="left">Accessories</td>
+                    <td align="right">4999</td>
+                    <td align="center">30</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="4" align="right">Total Products</td>
+                    <td align="center">4</td>
+                </tr>
+            </tfoot>
+        </table>
+    </body>
+</html>

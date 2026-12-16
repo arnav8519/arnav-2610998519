@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Practical 6</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            nav {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                background-color: #333;
+                padding: 1rem;
+            }
+
+            nav a {
+                color: white;
+                text-decoration: none;
+            }
+
+            .brand {
+                font-weight: bold;
+            }
+
+            ul {
+                display: flex;
+                gap: 1rem;
+                list-style: none;
+            }
+
+            main {
+                padding: 1rem;
+                margin: 0 auto;
+                min-width: 320px;
+                max-width: 900px;
+            }
+
+            /* Mobile layout */
+            @media (max-width: 600px) {
+                nav,
+                ul {
+                    flex-direction: column;
+                    gap: 0.5rem;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <nav>
+            <span class="brand">My Site</span>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <h1>Responsive Navbar</h1>
+            <p>Resize the window to see the mobile layout.</p>
+        </main>
+    </body>
+</html>
