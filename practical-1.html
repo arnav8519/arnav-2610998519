@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Practical 1</title>
+    </head>
+    <body>
+        <h1>Client–Server Architecture</h1>
+        <p>
+            The client (web browser) sends an HTTP request to the server, and
+            the server sends back an HTTP response.
+        </p>
+
+        <h2>HTTP Request</h2>
+        <pre>
+GET /index.html HTTP/1.1
+Host: example.com
+Accept: text/html</pre>
+
+        <h2>HTTP Response</h2>
+        <pre>
+HTTP/1.1 200 OK
+Content-Type: text/html
+Content-Length: 1256
+
+&lt;html&gt;...&lt;/html&gt;</pre>
+
+        <h2>Observe in Browser Developer Tools</h2>
+        <ol>
+            <li>Open the page and press F12 (or right-click → Inspect).</li>
+            <li>Go to the Network tab and reload the page.</li>
+            <li>
+                Click a request to view its Headers, Request, Response and
+                Preview.
+            </li>
+            <li>Check the method, URL, status code and response body.</li>
+        </ol>
+    </body>
+</html>
